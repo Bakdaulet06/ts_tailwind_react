@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Card Component Variants - UI Library</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49e619",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152111",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark min-h-screen text-[#131811] dark:text-white transition-colors duration-200">
+    <div class="layout-container flex flex-col items-center">
+        <!-- Top Navigation -->
+        <div class="w-full border-b border-solid border-[#e5e7e5] dark:border-[#2a3a25] bg-white dark:bg-[#1a2a15]">
+            <header class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-3">
+                        <div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined">layers</span>
+                        </div>
+                        <h2 class="text-lg font-extrabold tracking-tight">UI Library</h2>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-6">
+                        <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Components</a>
+                        <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Templates</a>
+                        <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Docs</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <label class="relative hidden sm:block">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+                            <span class="material-symbols-outlined text-sm">search</span>
+                        </span>
+                        <input
+                            class="w-64 bg-[#f1f4f0] dark:bg-[#23351e] border-none rounded-lg py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/50"
+                            placeholder="Search components..." type="text" />
+                    </label>
+                    <button class="p-2 rounded-lg bg-[#f1f4f0] dark:bg-[#23351e]">
+                        <span class="material-symbols-outlined">dark_mode</span>
+                    </button>
+                </div>
+            </header>
+        </div>
+        <main class="max-w-[1200px] w-full px-6 py-10">
+            <!-- Page Heading -->
+            <div class="flex flex-wrap justify-between items-end gap-6 mb-12">
+                <div class="max-w-2xl">
+                    <p class="text-4xl font-black leading-tight tracking-tight mb-4">Card Component Variants</p>
+                    <p class="text-[#6b8863] dark:text-gray-400 text-lg">A curated collection of versatile, responsive,
+                        and highly customizable card components designed for modern dashboards and SaaS applications.
+                    </p>
+                </div>
+                <button
+                    class="bg-[#f1f4f0] dark:bg-[#23351e] text-[#131811] dark:text-white px-6 py-3 rounded-xl font-bold text-sm flex items-center gap-2 hover:bg-[#e2e8e0] transition-colors">
+                    <span class="material-symbols-outlined text-base">description</span>
+                    View Documentation
+                </button>
+            </div>
+            <!-- Data / Analytics Cards Section -->
+            <section class="mb-16">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="material-symbols-outlined text-primary">analytics</span>
+                    <h2 class="text-2xl font-bold tracking-tight">Data &amp; Analytics</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Metric Card 1 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] p-6 rounded-xl shadow-sm border border-[#e5e7e5] dark:border-[#2a3a25] flex flex-col gap-4">
+                        <div class="flex justify-between items-start">
+                            <p class="text-sm font-semibold text-[#6b8863]">Total Revenue</p>
+                            <span class="text-primary material-symbols-outlined text-sm">trending_up</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <p class="text-3xl font-extrabold">$48,250</p>
+                            <p class="text-xs font-bold text-primary">+12.5%</p>
+                        </div>
+                        <div class="h-10 w-full bg-primary/5 rounded flex items-end overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-t from-primary/20 to-transparent"
+                                style="clip-path: polygon(0% 80%, 15% 70%, 30% 85%, 45% 60%, 60% 75%, 75% 40%, 90% 55%, 100% 30%, 100% 100%, 0% 100%);">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Metric Card 2 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] p-6 rounded-xl shadow-sm border border-[#e5e7e5] dark:border-[#2a3a25] flex flex-col gap-4">
+                        <div class="flex justify-between items-start">
+                            <p class="text-sm font-semibold text-[#6b8863]">Active Users</p>
+                            <span class="text-primary material-symbols-outlined text-sm">group</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <p class="text-3xl font-extrabold">2,420</p>
+                            <p class="text-xs font-bold text-primary">+4.2%</p>
+                        </div>
+                        <div class="h-10 w-full bg-primary/5 rounded flex items-end overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-t from-primary/20 to-transparent"
+                                style="clip-path: polygon(0% 60%, 15% 50%, 30% 70%, 45% 40%, 60% 65%, 75% 30%, 90% 45%, 100% 20%, 100% 100%, 0% 100%);">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Metric Card 3 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] p-6 rounded-xl shadow-sm border border-[#e5e7e5] dark:border-[#2a3a25] flex flex-col gap-4">
+                        <div class="flex justify-between items-start">
+                            <p class="text-sm font-semibold text-[#6b8863]">Conv. Rate</p>
+                            <span class="text-[#ff5555] material-symbols-outlined text-sm">trending_down</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <p class="text-3xl font-extrabold">3.8%</p>
+                            <p class="text-xs font-bold text-[#ff5555]">-0.6%</p>
+                        </div>
+                        <div class="h-10 w-full bg-red-500/5 rounded flex items-end overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-t from-red-500/20 to-transparent"
+                                style="clip-path: polygon(0% 30%, 15% 45%, 30% 40%, 45% 55%, 60% 45%, 75% 65%, 90% 60%, 100% 80%, 100% 100%, 0% 100%);">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Metric Card 4 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] p-6 rounded-xl shadow-sm border border-[#e5e7e5] dark:border-[#2a3a25] flex flex-col gap-4">
+                        <div class="flex justify-between items-start">
+                            <p class="text-sm font-semibold text-[#6b8863]">Avg. Session</p>
+                            <span class="text-primary material-symbols-outlined text-sm">timer</span>
+                        </div>
+                        <div class="flex items-baseline gap-2">
+                            <p class="text-3xl font-extrabold">4m 32s</p>
+                            <p class="text-xs font-bold text-primary">+18s</p>
+                        </div>
+                        <div class="h-10 w-full bg-primary/5 rounded flex items-end overflow-hidden">
+                            <div class="w-full h-full bg-gradient-to-t from-primary/20 to-transparent"
+                                style="clip-path: polygon(0% 70%, 15% 75%, 30% 65%, 45% 60%, 60% 50%, 75% 45%, 90% 35%, 100% 40%, 100% 100%, 0% 100%);">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Media-Rich Cards Section -->
+            <section class="mb-16">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="material-symbols-outlined text-primary">image</span>
+                    <h2 class="text-2xl font-bold tracking-tight">Media &amp; Marketing</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Media Card 1 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] rounded-xl overflow-hidden shadow-lg border border-[#e5e7e5] dark:border-[#2a3a25] group">
+                        <div class="h-56 bg-center bg-cover relative" data-alt="Modern workspace with laptop and coffee"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsdJNxGPhQmgxT7gXeV_B9xgicFl8sL1Op6eQIK7YT_RmRD9RL7kOjrEDgPhL_gLhs4smgRiX1MuYnfa9JY6OQd3LhQjtx8MSNSfQHneyLR7_QUEmb2ikcKy7v0vf90oKDohQ4r1_1rZGTWDaEwm5i-tycjUKghvehaEU84sJGM--jT7NqyBxq77_wupDNxJUnjTGNFH0h0cRWRtn_1gI7ZepoZhHg2jahDzLnk-I2Q5-9JZAUhbxQ0bpmJo5EjBdP39NoREFbPJo");'>
+                            <div class="absolute top-4 left-4">
+                                <span
+                                    class="bg-primary text-background-dark px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase">Workspace</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Optimizing
+                                Your Workflow</h3>
+                            <p class="text-[#6b8863] dark:text-gray-400 mb-6 leading-relaxed">Discover the top 10
+                                techniques for maintaining high productivity while working remotely. Our experts share
+                                their best setup secrets.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="size-8 rounded-full bg-gray-200" data-alt="Author profile avatar"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkTup9KR5fHGnOW_JjBadUS1RTeaZ67tPDW74ERgrXOApVA1bzOerhISORfGsNf57tnQhJsnZtJPl16EjZxP5K7ql53fso2xnUZEIfDMzhDlq5RU-eAVruhxe21MjheRQBvmozcgasrdLDrhz1ikO-6-FQNRx3egXBVEvW2h_yjFQu8AQ1VZQHkpKkvh9kMm6Aa0_VPPXZhQ8W2GqF4MPcJ_N0AXMflvFYeTRq5Jmhr7mFk-7NlkknRIpSQEdWJ962tSzN3S_NQZU"); background-size: cover;'>
+                                    </div>
+                                    <span class="text-xs font-semibold">Alex Rivera</span>
+                                </div>
+                                <div class="flex gap-3">
+                                    <button
+                                        class="text-sm font-bold text-[#131811] dark:text-white px-4 py-2 rounded-lg bg-[#f1f4f0] dark:bg-[#23351e] hover:bg-primary/20 transition-colors">Save</button>
+                                    <button
+                                        class="text-sm font-bold bg-primary text-background-dark px-6 py-2 rounded-lg hover:shadow-lg transition-all">Read
+                                        More</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Media Card 2 -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] rounded-xl overflow-hidden shadow-lg border border-[#e5e7e5] dark:border-[#2a3a25] group">
+                        <div class="h-56 bg-center bg-cover relative" data-alt="Team meeting in a modern glass office"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZRnSxYmrT94xkzQXBgsIYdeEq5zupBtj0Cgp9vGK97NJbi5wI_GIe29v1U0MkDocIcbTd1QPMxIOKWhPlNbPcmiFdXg3JcxjIeWdFK1Ujs4_vLybuuTG4ror7vOUoltq4OdHFMIR5BuVdtFhUIPFto-VtkgArYGUiKESVNwEiNdU08P13M1FS6bjssMbxWHBVsV7ycv7cSZqEOOxTmYbP1sifuIOfVP6n40mgVLHnU63ehtStV_6PJDQkTU6qXrHo9hQ2PXmMTro");'>
+                            <div class="absolute top-4 left-4">
+                                <span
+                                    class="bg-[#131811] text-white px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase">Events</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Global Design
+                                Summit 2024</h3>
+                            <p class="text-[#6b8863] dark:text-gray-400 mb-6 leading-relaxed">Join thousands of
+                                creatives worldwide for three days of inspiration, networking, and the future of user
+                                interface design.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="size-8 rounded-full bg-gray-200" data-alt="Author profile avatar"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfyIbbIyLWuZtoDqNI4vwJ8er_u-Lws9zsmJih480oZS7c_LvKYjUXsJInPjs5Hbvr1C0-5DFCJKgakWw4KpIe4gQrtIX3GGHKryy6d4o-he2Xmj8EQ8O98bHu2sctuRR6dLmB5usqp1Qqrp8-MCM70s3HjFdj8gWLysib_ophnbeU5TyC1-vv26bMGjiprCCoSXiLwTL0nsz-_Ukns6HGBaxGjzETRFNZCtzsJWK0ojDGysQcYbWWq5uc0b1A4XrE31ARWoXN5k0"); background-size: cover;'>
+                                    </div>
+                                    <span class="text-xs font-semibold">Sarah Chen</span>
+                                </div>
+                                <div class="flex gap-3">
+                                    <button
+                                        class="text-sm font-bold text-[#131811] dark:text-white px-4 py-2 rounded-lg bg-[#f1f4f0] dark:bg-[#23351e] hover:bg-primary/20 transition-colors">Remind
+                                        Me</button>
+                                    <button
+                                        class="text-sm font-bold bg-primary text-background-dark px-6 py-2 rounded-lg hover:shadow-lg transition-all">Get
+                                        Tickets</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Horizontal & Feature Cards -->
+            <section class="mb-16">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="material-symbols-outlined text-primary">view_quilt</span>
+                    <h2 class="text-2xl font-bold tracking-tight">Horizontal &amp; Specialized</h2>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <!-- Horizontal Card -->
+                    <div
+                        class="bg-white dark:bg-[#1a2a15] rounded-xl overflow-hidden shadow-sm border border-[#e5e7e5] dark:border-[#2a3a25] flex flex-col md:flex-row">
+                        <div class="w-full md:w-64 h-48 md:h-auto bg-center bg-cover"
+                            data-alt="Close up of a smart watch interface"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbY1tTx6WrjWgSzPTPeFNUsZShwpLvg61S_f6xtK1Q_KaDwdl_zk5L3rPiFox91BQDyLUju4-1_I-X5M3nMGo8Zqnp3z8yNWYXLdegnzs4PWrPgas2R-tBuMx8qj10LZAjE01x-OZH6fsIQGuDDsRaIGi1QdfXGmnp_iFpqoYtgijP8Tzg210qpLwBsB-KXT4H36SprJEYsACiL3epvUz3du--2Q4ep0peNNk-cHzIYEgketU2Ul-8UY2-Wk4AxBtLg-j-JN1u2r4");'>
+                        </div>
+                        <div class="flex-1 p-6 flex flex-col justify-center">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-lg font-bold">New Product Feature: Integration Sync</h4>
+                                <span
+                                    class="bg-primary/20 text-primary px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">Beta</span>
+                            </div>
+                            <p class="text-sm text-[#6b8863] dark:text-gray-400 mb-4">You can now synchronize your
+                                metrics across 50+ third-party integrations automatically every hour.</p>
+                            <div class="flex gap-4">
+                                <button class="text-xs font-bold underline decoration-primary underline-offset-4">Learn
+                                    about sync</button>
+                                <button
+                                    class="text-xs font-bold text-[#6b8863] hover:text-[#131811] dark:hover:text-white transition-colors">Dismiss</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Three-column Grid Basic Cards -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div
+                            class="bg-[#f1f4f0] dark:bg-[#1a2a15] p-6 rounded-xl border-2 border-transparent hover:border-primary/50 transition-all cursor-pointer">
+                            <div
+                                class="size-10 rounded-lg bg-primary/20 text-primary flex items-center justify-center mb-4">
+                                <span class="material-symbols-outlined">security</span>
+                            </div>
+                            <h5 class="text-base font-bold mb-2">Advanced Security</h5>
+                            <p class="text-sm text-[#6b8863] dark:text-gray-400">Multi-factor authentication and SOC2
+                                compliance built right in.</p>
+                        </div>
+                        <div
+                            class="bg-[#f1f4f0] dark:bg-[#1a2a15] p-6 rounded-xl border-2 border-transparent hover:border-primary/50 transition-all cursor-pointer">
+                            <div
+                                class="size-10 rounded-lg bg-primary/20 text-primary flex items-center justify-center mb-4">
+                                <span class="material-symbols-outlined">cloud_done</span>
+                            </div>
+                            <h5 class="text-base font-bold mb-2">Cloud Storage</h5>
+                            <p class="text-sm text-[#6b8863] dark:text-gray-400">Unlimited file hosting with 99.9%
+                                uptime guaranteed.</p>
+                        </div>
+                        <div
+                            class="bg-[#f1f4f0] dark:bg-[#1a2a15] p-6 rounded-xl border-2 border-transparent hover:border-primary/50 transition-all cursor-pointer">
+                            <div
+                                class="size-10 rounded-lg bg-primary/20 text-primary flex items-center justify-center mb-4">
+                                <span class="material-symbols-outlined">bolt</span>
+                            </div>
+                            <h5 class="text-base font-bold mb-2">Instant Setup</h5>
+                            <p class="text-sm text-[#6b8863] dark:text-gray-400">Deploy your first application in under
+                                60 seconds.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer Footer -->
+        <footer class="w-full border-t border-[#e5e7e5] dark:border-[#2a3a25] bg-white dark:bg-[#1a2a15] py-12 px-6">
+            <div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="size-6 bg-primary rounded flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined text-xs">layers</span>
+                        </div>
+                        <h2 class="font-bold tracking-tight">UI Library</h2>
+                    </div>
+                    <p class="text-sm text-[#6b8863] max-w-xs mb-6">Building beautiful interfaces shouldn't be hard. Use
+                        our component library to speed up your development.</p>
+                </div>
+                <div>
+                    <h6 class="font-bold text-sm mb-4">Product</h6>
+                    <ul class="text-sm text-[#6b8863] flex flex-col gap-2">
+                        <li><a class="hover:text-primary transition-colors" href="#">Components</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Pricing</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-bold text-sm mb-4">Company</h6>
+                    <ul class="text-sm text-[#6b8863] flex flex-col gap-2">
+                        <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-[#e5e7e5] dark:border-[#2a3a25] flex justify-between items-center text-xs text-[#6b8863]">
+                <p>© 2024 UI Library Components. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a class="hover:text-primary" href="#"><span
+                            class="material-symbols-outlined text-lg">public</span></a>
+                    <a class="hover:text-primary" href="#"><span
+                            class="material-symbols-outlined text-lg">alternate_email</span></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
