@@ -1,9 +1,9 @@
-import Card from "./Card"
+import Todo from "./Todo"
 function App() {
 
   return (
     <>
-      <Card></Card>
+      <Todo></Todo>
     </>
   )
 }
